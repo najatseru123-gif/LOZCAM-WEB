@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+table tr {
+    border-bottom: 2px solid #dee2e6;
+}
+table td, table th {
+    padding: 12px 15px !important;
+}

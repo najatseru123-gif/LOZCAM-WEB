@@ -1,0 +1,1 @@
+# TODO: Infallible Registration\n\n- [ ] Rewrite UserController::store (main handler)\n- [ ] Fix RegisteredUserController (legacy)\n- [ ] php artisan route:clear view:clear config:clear\n- [ ] Test register cliente/empleado → dashboard immediate ✓
